@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Gel Garden · Soft-body playground</title><link rel="stylesheet" href="./style.css"></head>
+<body>
+<main>
+<header><div><span class="eyebrow">PHYSICS LAB / 01</span><h1>Gel Garden<span class="dot">.</span></h1><p>A small game about moving a soft body through a garden.</p></div><button id="reset" type="button">Restart ↻</button></header>
+<section class="game" aria-label="Gel Garden playground">
+<div class="hud"><span><i class="seed"></i> <strong id="score">0 / 8</strong> seeds</span><span id="status" role="status" aria-live="polite">Explore the garden</span><span class="fps">120 Hz physics</span></div>
+<canvas id="garden" width="720" height="460" tabindex="0" aria-label="Soft-body game. Move with arrow keys or W A S D, or touch and drag on the garden. Collect eight seeds.">Your browser does not support canvas.</canvas>
+<div class="controls"><div><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd> or WASD</div><span>Touch or drag to guide the gel.</span></div>
+</section>
+<footer><span>Original dependency-free soft-body solver · Fixed timestep · No accounts or tracking</span><span>Prototype v0.1.0</span></footer>
+</main>
+<script type="module" src="./src/game.js"></script>
+</body></html>

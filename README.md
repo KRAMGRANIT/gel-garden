@@ -2,6 +2,8 @@
 
 An original, dependency-free browser mini-game and reusable JavaScript soft-body playground. Guide a flexible gel blob through a small obstacle garden and collect eight seeds.
 
+**[Play the live demo](https://kramgranit.github.io/gel-garden/)**
+
 ## Run locally
 
 Requires Python 3 for the static server; Node.js 20+ for the test suite.
@@ -54,4 +56,4 @@ input are provided now.
 
 Bug reports and contributions are welcome. See CONTRIBUTING.md and the MIT license.
 This is an initial public prototype; no claim of third-party adoption is made.
-The local test suite includes eleven tests, including a simulated full game run.
+The local test suite includes eleven tests, including a simulated full game run. GitHub Actions passed; the deployed demo was tested in desktop Chrome: all eight seeds collected, restart and arrow-key input verified, no console errors. Physical mobile testing remains pending.
